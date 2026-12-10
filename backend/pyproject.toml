@@ -1,0 +1,11 @@
+[project]
+name = "rembobine-backend"
+version = "0.1.0"
+description = "Téléchargement de vidéos / playlists YouTube pour les regarder hors ligne (stockage en dossiers, sans base de données)."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.162.4",
+    "pydantic>=2.14.3",
+    "pytubefix>=11.2.1",
+    "uvicorn[standard]>=0.54.0",
+]
