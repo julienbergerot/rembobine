@@ -1,7 +1,20 @@
 # Rembobine
 
-Télécharger des vidéos et des playlists YouTube pour les regarder hors ligne.
+> Un petit « vidéoclub » personnel : télécharger des vidéos et des playlists YouTube pour les regarder hors ligne, avec reprise de la lecture.
+
 Pour un usage personnel. **Aucune base de données** : tout tient dans des dossiers.
+
+## En bref
+
+- **File de téléchargement** reprenable : une vidéo à la fois, relancée automatiquement au redémarrage.
+- **Qualité 1080p** : image H.264 et son AAC assemblés par ffmpeg sans réencodage.
+- **Playlists suivies** : un bouton récupère les nouveaux épisodes ; une vidéo partagée entre playlists n'est stockée qu'une fois.
+- **Lecteur** avec streaming par requêtes Range et mémorisation de la position.
+- **Même architecture de déploiement que [PianoTrace](https://github.com/julienbergerot/pianotrace)** : proxy Next.js, mot de passe partagé, page « fermé » quand le PC est éteint.
+
+**Stack** : Python · FastAPI · pytubefix · ffmpeg · uv — Next.js · TypeScript · Tailwind · shadcn/ui
+
+---
 
 - `backend/` : FastAPI + pytubefix (gestion avec **uv**)
 - `frontend/` : Next.js + Tailwind + shadcn (gestion avec **pnpm**)
